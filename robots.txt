@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://badwolfunit.github.io/Asbestos-Removal/sitemap.xml
